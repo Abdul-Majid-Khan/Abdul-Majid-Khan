@@ -58,9 +58,13 @@
 
 ---
 
-## 🏆 Contribution Graph  
+## 🏆 Contribution Graph
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdul-Majid-Khan&theme=react-dark" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Abdul-Majid-Khan&theme=react-dark"
+    alt="GitHub Activity Graph"
+  />
 </p>
 
 ---
