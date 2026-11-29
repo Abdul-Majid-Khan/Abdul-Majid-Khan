@@ -7,9 +7,8 @@
 <br/>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Abdul-Majid-Khan&theme=tokyonight&no-frame=true&margin-w=10" alt="trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=Abdul-Majid-Khan&theme=tokyonight&no-frame=true&margin-w=10" alt="GitHub Trophies" />
 </p>
-
 ---
 
 ### 🚀 About Me
